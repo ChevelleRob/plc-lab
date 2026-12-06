@@ -32,6 +32,11 @@ The README is for students and visitors; maintenance rules live here.
 4. Add a row to the Tools table in `README.md`.
 5. Add a section for the tool to `CHANGELOG.md`, plus a home page entry for the new card.
 
+## More labs (sister sites)
+
+- The home page ends with a **More labs** section (`<section class="labs">`): one card per sister site (currently Electronics Lab), linking to its live URL, with that site's icon copied into `assets/labs/<site>.svg`. Sister-site cards have no version number.
+- When a new subject site is added, add its card to **every** site's More labs section (and copy its icon into each `assets/labs/`), with a home-page version bump and CHANGELOG entry on each.
+
 ## Icons and link previews
 
 - `assets/` holds the site icon (`favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`) and `social-preview.png` (1280 × 640), used as the link preview for every page and uploaded by hand as the repo's Social preview (Settings → General).

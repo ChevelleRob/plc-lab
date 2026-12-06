@@ -82,12 +82,17 @@ footer a{color:var(--c1)}
 .themebtn{display:inline-flex;align-items:center;gap:5px;margin-left:10px;align-self:center;background:transparent;border:1.5px solid rgba(255,255,255,.28);color:var(--onpanel);border-radius:6px;padding:3px 8px;font:inherit;font-size:12px;font-weight:600;cursor:pointer;line-height:1.2}
 .themebtn svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 @media (max-width:420px){ .brand > span:not(.ver){order:5;flex-basis:100%} }
+
+/* More labs: cards that link to the sister sites */
+.labs h2{margin-top:28px}
+.labs .tool .ico{width:30px;height:30px;flex:none;border-radius:7px}
+.labs .tool small{margin-top:1px}
 </style>
 </head>
 <body>
 <header class="top">
   <div class="inner">
-    <div class="brand"><h1>PLC Lab</h1><span>Practice tools for PLC students</span><span class="ver">v3.1</span><button class="themebtn" id="themeBtn" type="button"></button></div>
+    <div class="brand"><h1>PLC Lab</h1><span>Practice tools for PLC students</span><span class="ver">v3.2</span><button class="themebtn" id="themeBtn" type="button"></button></div>
   </div>
 </header>
 
@@ -193,6 +198,24 @@ footer a{color:var(--c1)}
       </a>
     </li>
   </ul>
+
+  <section class="labs" aria-labelledby="labsH">
+    <h2 id="labsH">More labs</h2>
+    <p class="muted" style="margin-top:0">Practice tools for other subjects, built the same way.</p>
+    <ul class="tools">
+    <li>
+      <a class="tool" href="https://chevellerob.github.io/electronics-lab/">
+        <img class="ico" src="assets/labs/electronics-lab.svg" alt="" width="30" height="30">
+        <span class="txt">
+          <b>Electronics Lab</b>
+          <small>Practice tools for electronics students: circuits, electron flow, Ohm’s law, batteries and solar, and more.</small>
+          <span class="plats"><span>Circuits</span><span>Ohm’s law</span><span>Batteries</span><span>Solar</span></span>
+        </span>
+        <span class="go" aria-hidden="true">›</span>
+      </a>
+    </li>
+    </ul>
+  </section>
 
   <footer class="muted">
     <a href="https://github.com/ChevelleRob/plc-lab/blob/main/CHANGELOG.md">What's new</a>

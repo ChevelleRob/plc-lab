@@ -5,6 +5,7 @@ Each tool has its own version number, shown in its header bar.
 
 ## Home page (`index.html`)
 
+- **v3.2** New “More labs” section at the bottom with a card linking to Electronics Lab
 - **v3.1** Site icon in the browser tab (and on the home screen when saved), and a preview image when a link to this page is shared; cards updated to the new tool versions
 - **v3.0** Addressing card: v1.6
 - **v2.9** Theme button in the header (Auto, Light, Dark), shared with every tool; all cards updated to the new tool versions
